@@ -30,10 +30,10 @@
     <p>Effective Date: December 2, 2026</p>
 
     <div class="policy-card">
-      <strong>100% Offline Commitment:</strong> DoomGuard operates entirely on your device. We do not collect, transmit, sell, or store your app usage history, screen activity, or personal information on any server.
+      <strong>Local-First Privacy Commitment:</strong> All app monitoring, focus timers, and lockouts run locally on your device. We never collect, transmit, or sell your app usage history, screen content, or personal browsing habits.
     </div>
 
-    <h2>1. Information We Access on Your Device</h2>
+    <h2>1. Data Stored Locally on Your Device</h2>
     <p>To enforce focus locks and session timers, DoomGuard stores your selected app list, focus timer timestamps, cooldown timers, and PRO activation state locally using Android <code>SharedPreferences</code>.</p>
 
     <h2>2. Android Permissions Explained</h2>
@@ -41,17 +41,23 @@
       <li><strong>Usage Access (<code>PACKAGE_USAGE_STATS</code>):</strong> Used strictly locally in real time to detect which user-selected app is currently in the foreground so session timers and focus locks can trigger.</li>
       <li><strong>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Used solely to display the DoomGuard mindful pause and lock screen when a guarded app hits its limit.</li>
       <li><strong>Installed Apps List (<code>QUERY_ALL_PACKAGES</code>):</strong> Used only inside the "Select Apps" screen so you can pick which apps you want to guard.</li>
+      <li><strong>Internet Access (<code>INTERNET</code>):</strong> Used <strong>only once</strong> when you manually enter a PRO activation key, solely to verify key authenticity and enforce the 2-device activation limit. No background usage telemetry or analytics are ever transmitted.</li>
       <li><strong>Foreground Service &amp; Notifications:</strong> Keeps the local timer active in the background and shows an ongoing status notification.</li>
     </ul>
     <p>DoomGuard does <strong>not</strong> use Android Accessibility Services, cannot read screen text, and never records keystrokes or passwords.</p>
 
-    <h2>3. Payments &amp; Refund Policy</h2>
-    <p>Optional PRO license upgrades (₹49 / ₹199 / ₹299) are processed securely via Razorpay. License keys are validated offline on your device via cryptographic SHA-256 verification.</p>
-    <p>
-      Due to the immediate delivery and irrevocable offline nature of software license keys, <strong>all sales are final and non-refundable once the activation key has been delivered</strong>. Users are encouraged to test the free tier (up to 2 apps with full focus and session limiting features) before purchasing PRO.
-    </p>
+    <h2>3. License Activation &amp; 2-Device Limit</h2>
+    <p>When you activate a PRO key inside DoomGuard, the app sends your license key together with a one-way SHA-256 anonymized device identifier to our license verification endpoint. No personal usage logs are attached.</p>
+    <ul>
+      <li><strong>Device Limit:</strong> Each activation key works on <strong>up to 2 Android devices</strong> (for example, your primary phone plus a backup or replacement phone).</li>
+      <li><strong>Third Device Restriction:</strong> Once an activation key has been redeemed on 2 distinct devices, it is permanently locked to those 2 devices and <strong>will not work on a 3rd device</strong>. Reinstalling DoomGuard on one of the already-activated 2 devices continues to work without using a new slot.</li>
+      <li><strong>Anti-Abuse:</strong> Sharing or publishing license keys publicly violates these terms and may result in key deactivation.</li>
+    </ul>
 
-    <h2>4. Contact &amp; Support</h2>
+    <h2>4. Payments &amp; Refund Policy</h2>
+    <p>Optional PRO license upgrades (₹49 / ₹199 / ₹299) are processed securely via Razorpay. Due to the immediate delivery of digital software license keys, <strong>all sales are final and non-refundable once the activation key has been delivered</strong>. Users are encouraged to test the free tier (up to 2 apps with full focus and session limiting features) before purchasing PRO.</p>
+
+    <h2>5. Contact &amp; Support</h2>
     <p>For licensing or technical support, reply directly to your license key confirmation email or reach out via the support email listed on the Razorpay checkout page.</p>
   </main>
 
