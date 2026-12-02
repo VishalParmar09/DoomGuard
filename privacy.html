@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>Privacy Policy &amp; Terms — DoomGuard</title>
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">
+        <img src="logo.png" alt="DoomGuard logo" width="36" height="36">
+        <span>DoomGuard</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#pricing">Pricing</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container policy-article">
+    <h1>Privacy Policy &amp; Terms</h1>
+    <p>Effective Date: December 2, 2026</p>
+
+    <div class="policy-card">
+      <strong>100% Offline Commitment:</strong> DoomGuard operates entirely on your device. We do not collect, transmit, sell, or store your app usage history, screen activity, or personal information on any server.
+    </div>
+
+    <h2>1. Information We Access on Your Device</h2>
+    <p>To enforce focus locks and session timers, DoomGuard stores your selected app list, focus timer timestamps, cooldown timers, and PRO activation state locally using Android <code>SharedPreferences</code>.</p>
+
+    <h2>2. Android Permissions Explained</h2>
+    <ul>
+      <li><strong>Usage Access (<code>PACKAGE_USAGE_STATS</code>):</strong> Used strictly locally in real time to detect which user-selected app is currently in the foreground so session timers and focus locks can trigger.</li>
+      <li><strong>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Used solely to display the DoomGuard mindful pause and lock screen when a guarded app hits its limit.</li>
+      <li><strong>Installed Apps List (<code>QUERY_ALL_PACKAGES</code>):</strong> Used only inside the "Select Apps" screen so you can pick which apps you want to guard.</li>
+      <li><strong>Foreground Service &amp; Notifications:</strong> Keeps the local timer active in the background and shows an ongoing status notification.</li>
+    </ul>
+    <p>DoomGuard does <strong>not</strong> use Android Accessibility Services, cannot read screen text, and never records keystrokes or passwords.</p>
+
+    <h2>3. Payments &amp; Refund Policy</h2>
+    <p>Optional PRO license upgrades (₹49 / ₹199 / ₹299) are processed securely via Razorpay. License keys are validated offline on your device via cryptographic SHA-256 verification.</p>
+    <p>
+      Due to the immediate delivery and irrevocable offline nature of software license keys, <strong>all sales are final and non-refundable once the activation key has been delivered</strong>. Users are encouraged to test the free tier (up to 2 apps with full focus and session limiting features) before purchasing PRO.
+    </p>
+
+    <h2>4. Contact &amp; Support</h2>
+    <p>For licensing or technical support, reply directly to your license key confirmation email or reach out via the support email listed on the Razorpay checkout page.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 DoomGuard • Vishal Parmar</span>
+      <div class="footer-links">
+        <a href="index.html">Back to Home</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
